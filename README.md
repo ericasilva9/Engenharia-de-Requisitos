@@ -62,17 +62,6 @@ Documentos relacionados:
 - [Documento consolidado do projeto](Unidade%205/Projeto_Engenharia-de-Requisitos_Clube%20(1).pdf)
 - [Lean Canvas](Unidade%205/Lean%20Canvas.jpeg)
 
-### Personas
-
-Os perfis abaixo são uma síntese utilizada no README e devem ser confirmados com o PDF consolidado antes da entrega final.
-
-| Persona | Características | Necessidades | Expectativas |
-|---|---|---|---|
-| **Sofia — candidata a sócia** | Interessada em praticar esporte no clube e pode usar celular ou computador. | Consultar modalidades, verificar horários e realizar o cadastro. | Processo simples, claro e informado em cada etapa. |
-| **Rafael — sócio da piscina** | Sócio cadastrado que acompanha informações esportivas e administrativas. | Consultar inscrições, mensalidades e documentos. | Encontrar rapidamente seus dados e situação atual. |
-| **Marina — administradora** | Responsável por sócios, modalidades, turmas e documentos. | Cadastrar sócios, validar documentos e atualizar vagas. | Visão organizada das informações e mudanças rápidas. |
-| **Lucas — usuário com necessidade de acessibilidade** | Precisa registrar preferências ou necessidades de acessibilidade. | Informar dados físicos e de acessibilidade durante o cadastro. | Registro correto e sem barreiras no fluxo. |
-
 Evidências no projeto:
 
 - [Documento consolidado com personas](Unidade%205/Projeto_Engenharia-de-Requisitos_Clube%20(1).pdf)
