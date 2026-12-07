@@ -19,6 +19,7 @@ O projeto foi inspirado no Núcleo de Esportes do CEUB e contou com uma visita t
 
 - **Protótipo no Figma:** [Acessar protótipo interativo](https://www.figma.com/proto/ndmYmNI4wDaGU2mhLOdiZI/Clubify?node-id=0-1&t=66AfOE5Mjmh60eMG-1)
 - **Site no GitHub Pages:** [Acessar o Clubify](https://ericasilva9.github.io/Engenharia-de-Requisitos/Unidade%205/clubify/)
+- **Avaliação da Comunidade** [Acessar o Formulário](https://docs.google.com/document/d/1tb9uMr6w3YE9ZPiW28o3fFvi6VuDddGvyLjPoqFM_rg/edit?usp=sharing)
 
 ## 🔐 Acesso ao painel administrativo
 
